@@ -17,9 +17,14 @@ All created or loaded interfaces must contain the following instance methods (it
 * resolve(dest) must return whether dest IP is responsive on the link, this must function even if the interface has no valid IP of its own or the dest is on a different network, ie. this operates on the link layer
 
 The driver must be able to raise events on behalf of the interfaces using the following format:
+
 "gert_packet" static, must always be this
+
 receiving IP address, the address the packet had as its destination
+
 sending IP address, the address associated with the sender
+
 protocol number, the number of the protocol this packet is carrying
+
 data, the raw data as received
 
